@@ -1,0 +1,55 @@
+/* Responsive */
+/* Navbar */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.4rem;
+    color: #2e7d32 !important;
+    letter-spacing: 1px;
+  }
+  [type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
+    border: none;
+}
+}
+
+/* About page */
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+    text-align: center;
+    justify-content: center;
+    padding-right: 0;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero p {
+    font-size: 1.0rem;
+  }
+
+  .about {
+    padding: 3rem 0;
+  }
+}
+
+/* Plant page */
+@media (max-width: 768px){
+  .plants-title {
+      font-size: 1.3rem;
+  }
+  .plants-subtitle {
+    font-size: 12px;
+  }
+}
+@media (max-width: 768px){
+  .cart-card {
+    margin-bottom: 8px;
+}
+.cart-actions input {
+    width: 40px;
+}
+.remove-btn {
+    padding: 8px 7px;
+}
+}

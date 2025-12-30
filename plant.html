@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verdantia | Bring Nature Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="./css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="./css/all.min.css">
+  <!-- Css style -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Green Haven</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="plant.html">Plants</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="./cart.html">
+              <i class="fas fa-shopping-cart"></i> Cart
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+<!-- Plants Page -->
+<section id="plants" class="plants-page py-5 mt-5">
+  <div class="container">
+
+    <!-- Page Title -->
+    <div class="text-center mb-4">
+      <h2 class="plants-title">Our Plant Collection</h2>
+      <p class="plants-subtitle">Browse our curated selection of indoor & outdoor plants.</p>
+    </div>
+
+    <!-- Search + Filter -->
+    <div class="row mb-4 justify-content-center">
+      <div class="col-md-6">
+        <input type="text" class="form-control search-box" placeholder="Search plants...">
+      </div>
+    </div>
+
+    <div class="text-center mb-4">
+      <button class="btn filter-btn active">All</button>
+      <button class="btn filter-btn">Indoor</button>
+      <button class="btn filter-btn">Outdoor</button>
+      <button class="btn filter-btn">Succulents</button>
+      <button class="btn filter-btn">Flowering</button>
+    </div>
+
+    <!-- Plant Cards -->
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="plant-card">
+          <a href="./plant-details.html"><img src="./images/plant-02.jpg" alt="Small Young Plant"></a>
+          <h5>Small Young Plant</h5>
+          <p class="price">$29.99</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="plant-card">
+          <a href="./plant-details.html"><img src="./images/plant-01.jpg" alt="Snake Plant"></a>
+          <h5>Snake Plant</h5>
+          <p class="price">$19.99</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="plant-card">
+          <a href="./plant-details.html"><img src="./images/plant-03.jpg" alt="Peace Lily"></a>
+          <h5>Peace Lily</h5>
+          <p class="price">$24.99</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="plant-card">
+          <a href="./plant-details.html"><img src="./images/plant-04.jpg" alt="Aloe Vera"></a>
+          <h5>Aloe Vera</h5>
+          <p class="price">$20.99</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="plant-card">
+          <a href="./plant-details.html"><img src="./images/plant-05.jpg" alt="Chinese money plant"></a>
+          <h5>Chinese Money Plant</h5>
+          <p class="price">$29.99</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="plant-card">
+          <a href="./plant-details.html"><img src="./images/plant-06.jpg" alt="Green leaves plant"></a>
+          <h5>Green Leaves Plant</h5>
+          <p class="price">$24.99</p>
+        </div>
+      </div>
+
+      <!-- Add more plants by copying card -->
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  <!-- Footer -->
+<footer class="footer-section text-center text-md-start">
+  <div class="container py-5">
+    <div class="row g-4">
+
+      <!-- About -->
+      <div class="col-md-4">
+        <h5 class="footer-title">Green Haven</h5>
+        <p class="footer-text">
+          Bringing nature closer to you. Verdantia offers a curated selection
+          of indoor and outdoor plants to brighten your home and workspace.
+        </p>
+      </div>
+
+      <!-- Useful Links -->
+      <div class="col-md-4">
+        <h5 class="footer-title">Quick Links</h5>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4">
+        <h5 class="footer-title">Contact</h5>
+        <ul class="list-unstyled footer-text">
+          <li>Email: support@greenhaven.com</li>
+          <li>Phone: +123 456 7890</li>
+          <li>Location: Green Avenue, Eco City</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="my-4">
+
+    <div class="text-center small footer-copy">
+      © 2025 Green Haven. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+
+  <!-- Bootstrap + jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="./js/all.min.js"></script>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/app.js"></script>
+
+</body>
+
+</html>

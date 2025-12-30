@@ -1,0 +1,402 @@
+/* =========================
+   Common CSS
+========================= */
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+}
+a{
+  text-decoration: none;
+}
+
+/* =========================
+   Navbar
+========================= */
+.custom-navbar {
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  color: #2e7d32 !important;
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+  color: #1b5e20 !important;
+  margin: 0 0.75rem;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #388e3c !important;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.3)),
+    url('../images/banner.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: right;
+  color: #1b5e20;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* =========================
+   Buttons
+========================= */
+.btn-green {
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  font-size: 1.05rem;
+  color: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.btn-green:hover {
+  transform: scale(1.05);
+  color: #ffffff;
+}
+
+/* =========================
+   Shop Section
+========================= */
+.shop {
+  padding: 5rem 0;
+  background-color: #f7fdf8;
+}
+
+.shop h2 {
+  color: #2e7d32;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* =========================
+   Cards (Global)
+========================= */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* =========================
+   About Section
+========================= */
+.about {
+  padding: 4rem 0;
+}
+
+.about h2 {
+  color: #2e7d32;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.about p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4e654e;
+}
+
+.about img {
+  border-radius: 20px;
+}
+
+/* =========================
+   Contact Page
+========================= */
+.contact-form-card {
+  border: 2px solid #77b784;
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form-card .form-control:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 0 0.2rem rgba(76, 175, 80, 0.25);
+}
+
+/* =========================
+   Plants Page
+========================= */
+.plants-page {
+  background: #f4f9f4;
+}
+
+.plants-title {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #2c5e3f;
+}
+
+.plants-subtitle {
+  color: #4b6d58;
+}
+
+.search-box {
+  border: 2px solid #77b784;
+  border-radius: 30px;
+  padding: 10px 20px;
+}
+
+.filter-btn {
+  background: transparent;
+  border: 2px solid #77b784;
+  color: #2c5e3f;
+  border-radius: 20px;
+  padding: 6px 20px;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #77b784;
+  color: #ffffff;
+}
+
+.plant-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e1efe3;
+  transition: 0.3s;
+}
+
+.plant-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+.plant-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.price {
+  color: #2c5e3f;
+  font-weight: 700;
+}
+
+/* =========================
+   Plant Details Page
+========================= */
+.plant-title {
+  font-size: 2.2rem;
+  color: #1b5e20;
+}
+
+.plant-category {
+  color: #66bb6a;
+  font-weight: 500;
+}
+
+.plant-price {
+  color: #2e7d32;
+  font-size: 1.6rem;
+  margin: 15px 0;
+}
+
+.plant-care li {
+  margin-bottom: 8px;
+  color: #2e7d32;
+}
+
+.plant-care i {
+  margin-right: 8px;
+}
+
+/* =========================
+   Cart Page
+========================= */
+.cart-title {
+  font-size: 2.2rem;
+  color: #1b5e20;
+}
+
+.cart-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #e8f5e9;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-item img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.cart-info h5 {
+  margin: 0;
+  color: #2e7d32;
+}
+
+.cart-info .price {
+  color: #66bb6a;
+  font-weight: 600;
+}
+
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-actions input {
+  width: 60px;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #c8e6c9;
+  text-align: center;
+}
+
+.remove-btn {
+  background: #e8f5e9;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: #2e7d32;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #c8e6c9;
+}
+
+.summary-card {
+  background: #f1f8f4;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.summary-card h5 {
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.summary-row.total {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* =========================
+   Footer
+========================= */
+.footer-section {
+  background: linear-gradient(135deg, #d9f4d1, #97daa2);
+  color: #2b4d34;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+
+.footer-title {
+  color: #1f3e2b;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-links a {
+  color: #1f3e2b;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #0f2d1a;
+  padding-left: 4px;
+}
+
+.footer-copy {
+  color: #1f3e2b;
+  opacity: 0.8;
+}
